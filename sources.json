@@ -1,10 +1,23 @@
 {
-  "ver": 10,
-  "updated": "2026-12-19",
-  "note": "光盒采集源配置。改了这里的 sources，App 下次打开会自动生效，不用重新发版。ver 只能往上加，App 不接受降级。",
-  "sources": [
-    { "name": "光速资源", "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8" },
-    { "name": "非凡资源", "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8" },
-    { "name": "百度资源", "api": "https://api.apibdzy.com/api.php/provide/vod" }
-  ]
+ "ver": 11,
+ "updated": "2026-12-26",
+ "note": "2026-12-26 实测：去非凡（全线503），新增红牛、魔都",
+ "sources": [
+  {
+   "name": "光速资源",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"
+  },
+  {
+   "name": "红牛资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/"
+  },
+  {
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/"
+  },
+  {
+   "name": "百度资源",
+   "api": "https://api.apibdzy.com/api.php/provide/vod"
+  }
+ ]
 }
